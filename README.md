@@ -1,2 +1,1 @@
-# When-Home-Is-Denied-Foundation-
-NGO
+# www.whenhomeisdeied.ca.org
